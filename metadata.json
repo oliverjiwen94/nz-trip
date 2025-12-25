@@ -1,0 +1,7 @@
+{
+  "name": "New Zealand South Island Odyssey",
+  "description": "A comprehensive 12-day travel guide for a self-drive honeymoon and photography tour of New Zealand's South Island, featuring budget planning, itinerary details, and AI-powered travel assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
